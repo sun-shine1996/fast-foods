@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    margin: auto; 
+  
+}
+
+
+/* Navbar umumiy uslubi */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background:bisque; 
+  padding: 10px 40px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+
+/* Logo qismi */
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar .logo img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.navbar .logo i {
+  font-size: 20px;
+  font-weight: bold;
+  color: #e63946; 
+  font-style: normal;
+}
+
+/* Menu qismi */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+}
+
+.navbar ul li {
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.navbar ul li:hover {
+  color: #e63946; 
+  transform: scale(1.1);
+}
+
+/* Button */
+.navbar button {
+  background: #e63946;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.navbar button:hover {
+  background: #d62828;
+  transform: scale(1.05);
+}
+
+@media(max-width:950px){
+    nav{
+        background-color: rgb(41, 38, 35);
+    }
+    *{
+        color: white;
+    }
+    nav ul{
+        display: none;
+    }
+    button{
+        background-color: black;
+        padding: 10px;
+        border-radius: 30px;
+    }
+
+}
+.body{
+  background-color: pink;
+}
+
+/**/
+.container{
+  background-color: pink;
+  padding: 20px;
+  border-radius: 10px;
+}
+.carusel-item img{
+  border-radius: 10px;
+}
+
+
+#caruselExampleInterval{
+  background-color: pink;
+  border-radius: 10px;
+
+}
+
+
+/* Umumiy section dizayni */
+section {
+  padding: 30px;
+  background: pink;
+  font-family: Arial, sans-serif;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color:red;
+}
+
+/* Container flex orqali qatorga joylashadi */
+.container,.container2,.container3, .container4 {
+  display: flex;
+  gap: 20px;              /* Cardlar orasidagi masofa */
+  justify-content: center;/* Markazga joylashadi */
+  flex-wrap: wrap;        /* Kichik ekranda pastga tushadi */
+}
+
+/* Card dizayni */
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px red;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s;
+  width: 300px;           /* Card kengligi */
+}
+
+.card:hover {
+  transform: translateY(-5px); /* Hover effekti */
+}
+
+/* Rasmlar */
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Narx yozuvi */
+.card span {
+  font-weight: bold;
+  color: red;
+}
+
+ .card .btn{
+  background-color: blue;
+  color:white;
+  border:1px solid blue;
+ }
+
+ 
+ /* Modal dizayni */
+.modal {
+  display: none; /* boshlanishida ko‘rinmaydi */
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  width: 300px;
+  text-align: center;
+  position: relative;
+}
+
+#closeBtn {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+
+
+/* footer qismi */
+
+.footer {
+  background: #333;
+  color:whitesmoke;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.footer h3 {
+  margin-bottom: 8px;
+}
+
+.footer a {
+  color: yellow;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
